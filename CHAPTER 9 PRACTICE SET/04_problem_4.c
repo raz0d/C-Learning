@@ -26,7 +26,7 @@ int main() {
         strcpy(e[i].name, name);
         printf("Salary: ");
         scanf("%f", &e[i].salary);
-    }
+    }    
     
     // Displaying all values with using "->"
     int structure_number;
