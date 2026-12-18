@@ -106,10 +106,16 @@ int compare(struct date, struct date);
 
 int main() {
 
-    struct date d1 = {16, 5, 2019};
+    struct date d1 = {13, 5, 2019};
     struct date d2 = {13, 5, 2019};
 
-    printf("%d", compare(d1, d2));
+    if (compare(d1, d2) == 0) {
+        printf("Same date\n");
+    } else if (compare(d1, d2) == 1) {
+        printf("Date 1 arrived after Date 2\n");
+    } else {
+        printf("Date 1 arrived before Date 2\n");
+    }
     
     return 0;
 }
