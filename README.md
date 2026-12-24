@@ -1,188 +1,159 @@
-
 <div align="center">
 
 # 💻 C Learning
 
-### My journey into the world of C programming 🚀
+**My completed journey through CodeWithHarry's C programming course**
 
-<p>
-  A collection of my C programming practice programs, chapter-wise exercises, and beginner projects as I learn the fundamentals of C.
-</p>
+A collection of C programs, chapter-wise exercises, practice sets, and a mini project.
 
-<p>
-  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" alt="C Language">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge" alt="Beginner Level">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge" alt="In Progress">
-</p>
+![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c)
+![Status](https://img.shields.io/badge/Course-Completed-brightgreen?style=for-the-badge)
+![Chapters](https://img.shields.io/badge/Chapters-11%2F11-blue?style=for-the-badge)
 
 </div>
 
----
+## 📖 About
 
-## 📖 About This Repository
+I completed **CodeWithHarry's 10-hour C programming course** to strengthen my programming fundamentals, logical thinking, and problem-solving skills.
 
-I'm following **CodeWithHarry's 10-hour C programming tutorial** to strengthen my programming fundamentals and improve my problem-solving skills.
-
-This repository serves as a record of my learning journey, where I upload practice programs, solve exercises, and build projects as I progress through the course.
-
-## 🚧 Current Progress
-
-I'm still following the tutorial and learning new concepts. The programs and exercises in this repository reflect my progress so far.
-
-I'll continue uploading code, solving practice questions, and adding projects as I move through the remaining chapters of the video.
-
-> 💡 This is an ongoing learning journey, not a completed course or a finished project.
-
+This repository documents my learning through practical implementations, from writing my first C program to working with pointers, structures, file handling, and dynamic memory allocation.
 
 ## 📚 Learning Resource
 
 <div align="center">
 
 <a href="https://youtu.be/aZb0iu4uGwA">
-  <img src="https://img.youtube.com/vi/aZb0iu4uGwA/maxresdefault.jpg" alt="CodeWithHarry C Programming Tutorial" width="80%">
+  <img src="https://img.youtube.com/vi/aZb0iu4uGwA/maxresdefault.jpg" alt="CodeWithHarry C Programming Tutorial" width="75%">
 </a>
 
-<p align="center">
-  <a href="https://youtu.be/aZb0iu4uGwA">
-    <strong>C Language Tutorial for Beginners</strong>
-  </a>
-</p>
+**[C Language Tutorial for Beginners](https://youtu.be/aZb0iu4uGwA)**
 
-<p>
-  <strong>Instructor:</strong>
-  <a href="https://www.youtube.com/@CodeWithHarry">CodeWithHarry</a>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Duration-10%20Hours-blue?style=flat-square" alt="Duration">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Chapters-0--11-green?style=flat-square" alt="Chapters">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Includes-Practice%20Sets-orange?style=flat-square" alt="Practice Sets">
-</p>
-
-<p>
-  <a href="https://youtu.be/aZb0iu4uGwA">▶ Watch on YouTube</a>
-</p>
+Instructor: [CodeWithHarry](https://www.youtube.com/@CodeWithHarry) · Duration: 10 hours
 
 </div>
 
-I'm following this tutorial chapter by chapter, completing practice questions and building projects as I learn. All code in this repository represents my personal learning and practice.
+The chapter titles and sequence follow *The Ultimate C Handbook*, which accompanies the course.
+
+## ✅ Course Completion
+
+- [✅] Getting started with C
+- [✅] Chapters 1–11 completed
+- [✅] Chapter-wise practice sets included
+- [✅] Number Guessing Game included
 
 ## 📂 Repository Structure
 
-<pre>
-  C-Learning/
-  │
-  ├── CHAPTER 0/
-  │
-  ├── CHAPTER 1/
-  ├── CHAPTER 1 PRACTICE SET/
-  │
-  ├── CHAPTER 2/
-  ├── CHAPTER 2 PRACTICE SET/
-  │
-  ├── CHAPTER 3/
-  ├── CHAPTER 3 PRACTICE SET/
-  │
-  ├── CHAPTER 4/
-  ├── CHAPTER 4 PRACTICE SET/
-  │
-  ├── CHAPTER 5/
-  ├── CHAPTER 5 PRACTICE SET/
-  │
-  ├── CHAPTER 6/
-  ├── CHAPTER 6 PRACTICE SET/
-  │
-  ├── CHAPTER 7/
-  ├── CHAPTER 7 PRACTICE SET/
-  │
-  ├── CHAPTER 8/
-  ├── CHAPTER 8 PRACTICE SET/
-  │
-  ├── CHAPTER 9/
-  ├── CHAPTER 9 PRACTICE SET/
-  │
-  │
-  ├── PROJECT 1/
-  │     └── main.c
-  │
-  └── ... More chapters, practice sets, and projects
-          will be added as I progress through the course! 🚀
-</pre>
+Top-level layout (individual exercise files and compiled executables are omitted for readability):
 
-<p align="center">
-  <em>The repository will expand as I work through the remaining chapters, exercises, and projects.</em>
-</p>
+```text
+C-Learning/
+│
+├── CHAPTER 00 - Getting Started/
+│
+├── CHAPTER 01 - Variables, Constants and Keywords/
+├── CHAPTER 01 - PRACTICE SET/
+│
+├── CHAPTER 02 - Instructions and Operators/
+├── CHAPTER 02 - PRACTICE SET/
+│
+├── CHAPTER 03 - Conditional Instructions/
+├── CHAPTER 03 - PRACTICE SET/
+│
+├── CHAPTER 04 - Loop Control Instruction/
+├── CHAPTER 04 - PRACTICE SET/
+│
+├── CHAPTER 05 - Functions and Recursion/
+├── CHAPTER 05 - PRACTICE SET/
+│
+├── CHAPTER 06 - Pointers/
+├── CHAPTER 06 - PRACTICE SET/
+│
+├── CHAPTER 07 - Arrays/
+├── CHAPTER 07 - PRACTICE SET/
+│
+├── CHAPTER 08 - Strings/
+├── CHAPTER 08 - PRACTICE SET/
+│
+├── CHAPTER 09 - Structures/
+├── CHAPTER 09 - PRACTICE SET/
+│
+├── CHAPTER 10 - File Input and Output/
+├── CHAPTER 10 - PRACTICE SET/
+│
+├── CHAPTER 11 - Dynamic Memory Allocation/
+├── CHAPTER 11 - PRACTICE SET/
+│
+├── PROJECT 1/
+│   └── main.c
+│
+└── README.md
+```
 
-## 🎯 Learning Objectives
+The introductory folder is numbered 00 to distinguish it from the handbook's 11 numbered chapters. Each chapter has a separate practice-set folder where applicable.
 
-- 📌 Understand the fundamentals of C programming.
-- 🔢 Learn about variables, data types, operators, and expressions.
-- 🔀 Practise conditional statements, loops, and functions.
-- 🧠 Improve logical thinking and problem-solving skills.
-- 📝 Solve chapter-wise practice questions.
-- 🛠️ Build small projects using the concepts I've learned.
-- 🌱 Learn Git and GitHub while maintaining and organising my code.
+## 🧠 Topics Covered
 
-## 🚀 Projects
+| Chapter | Topic | Key Concepts |
+| :---: | --- | --- |
+| 00 | Getting Started | Environment setup, first C program |
+| 01 | Variables, Constants & Keywords | Data types, declarations, input and output |
+| 02 | Instructions and Operators | Arithmetic operators, type conversion, precedence |
+| 03 | Conditional Instructions | `if`, `else`, `switch`, logical and relational operators |
+| 04 | Loop Control Instruction | `for`, `while`, `do-while`, `break`, `continue` |
+| 05 | Functions and Recursion | Function declarations, arguments, recursive calls |
+| 06 | Pointers | Memory addresses, dereferencing, passing addresses |
+| 07 | Arrays | One-dimensional and multidimensional arrays, pointer arithmetic |
+| 08 | Strings | Character arrays, string input/output and library functions |
+| 09 | Structures | User-defined types, arrays of structures, `typedef` |
+| 10 | File Input / Output | File pointers, reading and writing files |
+| 11 | Dynamic Memory Allocation | `malloc()`, `calloc()`, `realloc()`, `free()` |
 
-<h3>
-    🎮 1. Number Guessing Game
-</h3>
+## 🎮 Mini Project
 
-A simple console-based game in which the computer generates a random number between **1 and 100**, and the player tries to guess it.
+### Number Guessing Game
 
-**Concepts Practised**
+A console-based game where the computer generates a random number between **1 and 100**, and the player attempts to guess it.
 
-- Variables and user input
-- Conditional statements (`if-else`)
-- Loops (`while`)
-- Random number generation using `rand()` and `srand()`
-- Basic program logic
+**Concepts applied:** variables, user input, conditional statements, loops, and random number generation using `rand()` and `srand()`.
 
-**📄 Source Code:** [`PROJECT 1/main.c`](./PROJECT%201/main.c)
-
-<p align="center">
-  <em>More projects will be added as I progress through the course and learn new programming concepts.</em>
-</p>
+**Source code:** [PROJECT 1/main.c](./PROJECT%201/main.c)
 
 ## 🛠️ Tools & Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/C-Programming-blue?style=flat-square&logo=c" alt="C">
-  <br>
-  <img src="https://img.shields.io/badge/GCC-Compiler-lightgrey?style=flat-square&logo=gnu" alt="GCC">
-  <br>
-  <img src="https://img.shields.io/badge/VS%20Code-Editor-blue?style=flat-square&logo=visualstudiocode" alt="Visual Studio Code">
-  <br>
-  <img src="https://img.shields.io/badge/Git-Version%20Control-orange?style=flat-square&logo=git" alt="Git">
-  <br>
-  <img src="https://img.shields.io/badge/GitHub-Code%20Hosting-black?style=flat-square&logo=github" alt="GitHub">
-</p>
+- **C** — programming language
+- **GCC** — compiler
+- **Visual Studio Code** — code editor
+- **Git & GitHub** — version control and code hosting
 
-- **C:** Programming language
-- **GCC:** C compiler
-- **Visual Studio Code:** Code editor
-- **Git:** Version control
-- **GitHub:** Code hosting and progress tracking
+## ▶️ Running the Programs
 
-## 📈 Progress
+Clone the repository:
 
-I'm currently working through the course and practising the concepts covered in each chapter.
+```bash
+git clone https://github.com/raz0d/C-Learning.git
+cd C-Learning
+```
 
-This repository is a **work in progress**. I'll continue adding new programs, practice solutions, and projects as I learn. The code may evolve as I improve my understanding and find better ways to solve problems.
+Open the folder of the program you want to run and compile its `.c` file using GCC:
+
+```bash
+gcc filename.c -o program
+```
+
+Run it on Linux/macOS using `./program`, or on Windows using `.\program.exe` (compile with `-o program.exe`).
+
+For file-handling exercises, run the program from its own directory so it can access its accompanying files.
 
 ## 🙌 Acknowledgements
 
-Special thanks to **[CodeWithHarry](https://www.youtube.com/@CodeWithHarry)** for providing beginner-friendly programming tutorials and learning resources.
+Special thanks to **[CodeWithHarry](https://www.youtube.com/@CodeWithHarry)** for the C programming tutorial, handbook, and practice exercises.
 
 ---
 
 <div align="center">
 
-### 🌱 Learning by doing
+**Course completed. The learning continues. 🚀**
 
-**One concept and one program at a time.** 🚀
-
-<sub>Made with 💙 while learning C programming.</sub>
+Made with 💙 by [Razod](https://github.com/raz0d).
 
 </div>
